@@ -6,3 +6,4 @@ const entry =
 // One fixed tray, written the same way on every run.
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", entry, "utf8");
+// A small harbor bell echoed across calm water at sunrise.
